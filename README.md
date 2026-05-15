@@ -112,3 +112,7 @@ The project follows the layered architecture pattern described in the course rea
 The service depends on the `WardenAPI` interface rather than the concrete simulated client, which means a real HTTP client could replace the simulated one by changing a single line in `Main.java`. No other code would need to change.
 
 The CSV file is treated as a frozen snapshot of authoritative data and is never written to by the program.
+
+## AI Acknowledgement
+
+This project was developed with assistance from Claude (Anthropic). AI was used as a learning partner and coding aid throughout the build, including helping with architectural decisions, explaining course concepts, drafting code, and writing documentation.
